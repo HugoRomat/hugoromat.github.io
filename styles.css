@@ -83,6 +83,7 @@ strong { font-weight: 600; color: var(--ink); }
 .eyebrow { font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 6px; }
 .hero-title { font-size: 46px; font-weight: 500; letter-spacing: -0.025em; line-height: 1.1; margin: 0; }
 .hero-role { font-size: 15px; color: var(--ink-soft); margin-top: 4px; }
+.hero-logo { display: inline-block; vertical-align: -2px; }
 .hero-lede { max-width: 900px; font-size: 16.5px; line-height: 1.6; color: var(--ink-soft); padding-top: 20px; border-top: 1px solid var(--line-strong); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; }
 .chip { font-size: 14px; font-weight: 600; color: var(--ink); border-bottom: 1px solid var(--line-strong); padding-bottom: 1px; transition: color 0.2s ease, border-color 0.2s ease; }
@@ -140,7 +141,7 @@ h2.section {
 .key-papers li, .impact-list li { padding: 8px 0; border-top: 1px solid var(--line); }
 .key-papers li:first-child, .impact-list li:first-child { border-top: 0; padding-top: 0; }
 .key-papers li:last-child, .impact-list li:last-child { padding-bottom: 0; }
-.key-papers a { font-size: 14px; font-weight: 600; color: var(--ink); }
+.key-papers a, .key-papers .kp-title { font-size: 14px; font-weight: 600; color: var(--ink); }
 .key-papers a:hover { color: var(--accent); text-decoration: none; }
 .kp-venue { margin-left: 6px; font-size: 12px; color: var(--ink-faint); }
 .kp-award { color: var(--gold); font-weight: 600; margin-left: 4px; }

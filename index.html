@@ -112,10 +112,10 @@
         <div>
           <p class="eyebrow">Inventor &middot; Engineer &middot; Researcher</p>
           <h1 class="hero-title">Hugo Romat</h1>
-          <p class="hero-role">Senior Research Engineer, Ph.D. &middot; Microsoft Research (EPIC), Seattle</p>
+          <p class="hero-role">Senior Research Engineer, Ph.D. &middot; <svg class="hero-logo" width="15" height="15" aria-hidden="true"><use href="#ms"></use></svg> Microsoft Research (EPIC), Seattle</p>
         </div>
       </div>
-      <p class="hero-lede">I invent and engineer <strong>new mediums for the age of AI</strong>: places where people and AI <strong>collaborate, reason, discover, and create</strong> together. I work hands-on across generative AI models, real-time interfaces, and the infrastructure that connects them, turning research ideas into working systems. I take my ideas from early prototypes to features shipped in Microsoft products like Copilot, OneNote, and Xbox. I&rsquo;m passionate about building the future: making bold ideas real enough to experience, then using what we learn to shape research and products.</p>
+      <p class="hero-lede">I <strong>train and evaluate AI models</strong>, and build the real-time systems around them. My work spans <strong>generative UI, live image generation, multi-agent collaboration, and pen + AI</strong>, with evaluation grounded in human behavior. At Microsoft Research, I take ideas from research prototypes to shipped features in Copilot, OneNote, and Xbox. My goal is to turn advances in AI into <strong>new mediums for thinking, creating, and working</strong>.</p>
       <div class="chips">
         <a class="chip" href="mailto:romathugo@microsoft.com">Email</a>
         <a class="chip" href="https://scholar.google.com/citations?user=OaWHvB8AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
@@ -123,22 +123,6 @@
         <a class="chip" href="https://dl.acm.org/profile/99658993819" target="_blank" rel="noopener">ACM</a>
         <a class="chip" href="https://www.linkedin.com/in/hugo-romat-3a64b188/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
-    </div>
-  </section>
-
-  <section id="projects" class="band band-white">
-    <div class="wrap showreel-row">
-      <div class="showreel-text">
-        <p class="eyebrow">Showreel</p>
-        <h2 class="section">What if&hellip;</h2>
-        <p class="section-lede">My current projects explore possible futures for generative AI: interfaces that come alive, respond, and evolve in real time.</p>
-        <p class="section-lede">What if an AI-generated result were a starting point, rather than a final answer? These prototypes explore content you can keep shaping as your ideas develop. This work has led to papers at CHI and UIST, as well as product features.</p>
-      </div>
-      <figure class="showreel">
-        <video controls playsinline preload="metadata" poster="assets/media/showreel-cover.jpg" aria-label="What if... a showreel of interactive generative AI prototypes">
-          <source src="assets/media/showreel.mp4" type="video/mp4" />
-        </video>
-      </figure>
     </div>
   </section>
 
@@ -156,7 +140,7 @@
             <p class="area-kicker">2023 &mdash; today</p>
             <h3 class="area-title">Media that come alive</h3>
             <p class="area-sub">Generative AI as an interactive, living medium.</p>
-            <p class="area-tags"><span class="tag">Generative UI</span><span class="tag">Interactive diffusion</span><span class="tag">Spatial prompting</span><span class="tag">Generative AR</span><span class="tag">Vibe gaming</span></p>
+            <p class="area-tags"><span class="tag">Model fine-tuning</span><span class="tag">Evaluation &amp; benchmarks</span><span class="tag">Generative UI</span><span class="tag">Real-time diffusion</span><span class="tag">Multi-agent systems</span><span class="tag">Spatial prompting</span></p>
           </div>
         </header>
 
@@ -167,7 +151,26 @@
           </div>
           <div class="area-card">
             <h4 class="area-h">My work</h4>
-            <p class="impact-lead">My work explores AI beyond the chat box, from reusable prompting tools to canvases for developing ideas. It has received three Honorable Mention awards across CHI and UIST and led to eight patent filings. Alongside this research, I led work on image generation and image understanding in Copilot, and the generative image pipeline for Xbox Design Lab controllers.</p>
+            <p class="impact-lead">I train and evaluate the models behind AI beyond the chat box: fine-tuned models that generate interfaces in real time, diffusion pipelines that run live on local GPUs, and benchmarks that measure what works for people. This research has received three Honorable Mention awards across CHI and UIST and led to eight patent filings.</p>
+            <p>Alongside this research, I led work on image generation and image understanding in Copilot, and the generative image pipeline for Xbox Design Lab controllers.</p>
+          </div>
+        </div>
+
+        <div class="area-cols">
+          <div class="area-card">
+            <h4 class="area-h">Models &amp; systems</h4>
+            <ul class="impact-list">
+              <li><strong>InstantUI &middot; Real-time generative UI</strong><p>Fine-tuned the first model to stream generative UI live in a phone app, producing a UI card in about 47&nbsp;ms versus about 23&nbsp;seconds with a frontier LLM. Packaged it as a component that any agent harness can call.</p></li>
+              <li><strong>Flowing &amp; Kinetic Diffusion</strong><p>Brought real-time image generation to a laptop GPU at about 10&ndash;15 frames per second, and built Kinetic Diffusion to animate any image. The work drew interest from product teams across Windows, Office, and OneDrive.</p></li>
+              <li><strong>Coalescence &middot; Multi-agent canvas</strong><p>Lead engineer of a collaborative canvas where people and agents work together. I built its agent architecture, memory, and backend, which became the foundation other researchers extended.</p></li>
+            </ul>
+          </div>
+          <div class="area-card">
+            <h4 class="area-h">Evaluation</h4>
+            <ul class="impact-list">
+              <li><strong>GenUI benchmark &amp; leaderboard</strong><p>Lead engineer on a cross-organization benchmark of state-of-the-art generative UI. I use observations of human behavior to build synthetic user simulations that evaluate which interface works best, when, and for whom.</p></li>
+              <li><strong>AI-Likeness</strong><p>Started an effort to measure and reduce how &ldquo;AI-generated&rdquo; layouts, text, and images look, combining new metrics with model training.</p></li>
+            </ul>
           </div>
         </div>
 
@@ -183,6 +186,7 @@
             <ul class="key-papers">
               <li><a href="#pub-marquardtrrpprd25">ImaginationVellum</a><span class="kp-venue">UIST 2025 <span class="kp-award">&#9733; Honorable Mention</span></span><p>An ideation canvas where spatial layout, generative strokes, and history become the prompt.</p></li>
               <li><a href="#pub-richeogbrpmih25">AI-Instruments</a><span class="kp-venue">CHI 2025 <span class="kp-award">&#9733; Honorable Mention</span></span><p>Prompts become reusable tools you apply directly to content.</p></li>
+              <li><strong class="kp-title">MaterialVellum</strong><span class="kp-venue">UIST 2026</span><p>Material affordances that steer and constrain generative AI. Also published as a patent.</p></li>
               <li><a href="#pub-shenmrhrc26">Texterial</a><span class="kp-venue">CHI 2026 <span class="kp-award">&#9733; Honorable Mention</span></span><p>Shape text with gestures, using a language model to interpret your edits.</p></li>
               <li><a href="#pub-gmeinermbrpbrmh25">Intent Tagging</a><span class="kp-venue">CHI 2025</span><p>Short prompts attached to specific parts of your content to guide generation.</p></li>
               <li><a href="#pub-shen2026live">Live Artifacts</a><span class="kp-venue">2026</span><p>Dynamic media built from editable layers that retain the instructions used to generate them.</p></li>
@@ -217,7 +221,7 @@
 
         <div class="future" hidden>
           <h4 class="area-h">Building the future</h4>
-          <p class="future-lede">Five directions I&rsquo;m building toward. Explore them in <a href="#projects">What if&hellip;</a></p>
+          <p class="future-lede">Five directions I&rsquo;m building toward.</p>
           <div class="future-grid">
             <div class="future-item"><h5>Pixel UI</h5><p>Interfaces become generated, adaptive, and infinitely malleable. Every pixel can respond.</p></div>
             <div class="future-item"><h5>Kinetic Diffusion</h5><p>Media becomes something you shape, not just consume. Artifacts stay alive and explorable.</p></div>
@@ -233,7 +237,7 @@
         <header class="area-head">
           <span class="area-num" aria-hidden="true">02</span>
           <div class="area-head-text">
-            <p class="area-kicker">2019 &mdash; 2025</p>
+            <p class="area-kicker">2019 &mdash; 2026</p>
             <h3 class="area-title">Ink &amp; new input</h3>
             <p class="area-sub">Pen, touch, and devices that bring interaction closer to thought.</p>
             <p class="area-tags"><span class="tag">Digital ink</span><span class="tag">Pen + touch</span><span class="tag">Handwriting AI</span><span class="tag">Cross-device</span><span class="tag">Accessibility</span></p>
@@ -248,7 +252,7 @@
           <div class="area-card">
             <h4 class="area-h">My work</h4>
             <p class="impact-lead">My research explores how ink can act on data, reshape documents, and move across devices. This work appeared at CHI, UIST, and IEEE VR and received a CHI Honorable Mention. As a Microsoft Research intern in 2018, I demonstrated pen and touch techniques for content and data visualization to Satya Nadella, Panos Panay, and Rajesh Jha in a DTR, informing Microsoft&rsquo;s pen-first product direction.</p>
-            <p>On Microsoft&rsquo;s Pen &amp; Ink team, I connected research with product development, leading prototypes for OneNote, Loop, and Copilot. This work led to ink straightening and sketch-to-image in OneNote, a winning Office AI hackathon project, and an ink canvas for Loop. I also mentored Microsoft Research interns working on cross-device and pen interaction.</p>
+            <p>On Microsoft&rsquo;s Pen &amp; Ink team, I connected research with product development, leading prototypes for OneNote, Loop, and Copilot. This multi-year effort on pen + AI led to ink straightening and sketch-to-image in OneNote, a winning Office AI hackathon project, and ultimately Microsoft Ink Canvas, shipped in 2026. I also mentored Microsoft Research interns working on cross-device and pen interaction.</p>
           </div>
         </div>
 
@@ -274,6 +278,7 @@
           <div class="area-card">
             <h4 class="area-h">In products</h4>
             <ul class="impact-list">
+              <li><strong>Microsoft Ink Canvas &middot; Shipped 2026</strong><p>An AI-powered, pen-first app pre-installed on Surface Pro 12-inch (2nd Edition) and available on Windows through the Microsoft Store. It is the result of five years of work on pen + AI, from research prototypes and generative ink to pen-driven image generation.</p></li>
               <li><strong>OneNote &middot; Ink straightening</strong><p>Designed and implemented the straightening algorithms that make handwriting more legible, shipped them in the OneNote codebase, and led the end-to-end evaluation through rollout.</p></li>
               <li><strong>OneNote &middot; Sketch to image</strong><p>Turned our prototypes into sketch-to-image on the OneNote canvas with the Pen &amp; Ink incubation team.</p></li>
               <li><strong>Loop &middot; Ink as a first-class citizen</strong><p>Won 1st place in the 2025 Office AI hackathon with ink on the lock screen, in Loop, and in Copilot chat. The product team then started building an ink canvas into Loop.</p></li>
@@ -396,7 +401,7 @@
                 <p class="xp-org">Microsoft Research, EPIC <span class="place">&middot; Seattle</span></p>
               </div>
             </div>
-            <p class="xp-note">Building the foundations for AI-native experiences: generative UI, real-time image generation, and the shared platform behind the team&rsquo;s prototypes.</p>
+            <p class="xp-note">Building and evaluating models for AI-native experiences: real-time generative UI, real-time image generation, generative UI benchmarks, and the shared platform behind the team&rsquo;s prototypes.</p>
           </div>
         </div>
         <div class="xp">
