@@ -1,10 +1,19 @@
 /* Hugo Romat — personal site interactions
    - BibTeX cite popovers with copy-to-clipboard
    - Smooth scroll-to-top for the portrait / name
-   - Active section highlighting in the top nav
    ------------------------------------------------------------------------- */
 (function () {
   'use strict';
+
+  /* Old homepage links to papers and journey chapters now live on their own pages */
+  if (location.hash.indexOf('#pub-') === 0 && !document.querySelector('.pub-list')) {
+    location.replace('publications.html' + location.hash);
+    return;
+  }
+  if (location.hash.indexOf('#area-') === 0 && !document.querySelector('.area')) {
+    location.replace('journey.html' + location.hash);
+    return;
+  }
 
   /* ——— Cite popovers ——— */
   function closeAllCites(except) {
@@ -111,6 +120,11 @@
     setTimeout(function () { el.classList.remove('pub-highlight'); }, 3200);
   }
 
+  if (location.hash.indexOf('#pub-') === 0) {
+    var linkedPub = document.getElementById(location.hash.slice(1));
+    if (linkedPub) highlightPub(linkedPub);
+  }
+
   document.querySelectorAll('a.featured-card, a[href^="#pub-"]').forEach(function (a) {
     a.addEventListener('click', function (e) {
       var id = a.getAttribute('href').slice(1);
@@ -122,37 +136,5 @@
       history.replaceState(null, '', '#' + id);
     });
   });
-
-  /* ——— Smooth-scroll top nav + active highlight ——— */
-  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.topnav a[href^="#"]'));
-  navLinks.forEach(function (link) {
-    link.addEventListener('click', function (e) {
-      var id = link.getAttribute('href').slice(1);
-      var target = document.getElementById(id);
-      if (!target) return;
-      e.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      history.replaceState(null, '', '#' + id);
-    });
-  });
-
-  var sections = navLinks
-    .map(function (l) { return document.getElementById(l.getAttribute('href').slice(1)); })
-    .filter(Boolean);
-
-  if ('IntersectionObserver' in window && sections.length) {
-    var byId = {};
-    navLinks.forEach(function (l) { byId[l.getAttribute('href').slice(1)] = l; });
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          navLinks.forEach(function (l) { l.classList.remove('active'); });
-          var active = byId[entry.target.id];
-          if (active) active.classList.add('active');
-        }
-      });
-    }, { rootMargin: '-20% 0px -70% 0px', threshold: 0 });
-    sections.forEach(function (s) { observer.observe(s); });
-  }
 
 })();

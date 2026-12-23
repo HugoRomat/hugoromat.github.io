@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<title>Journey | Hugo Romat</title>
+<meta name="description" content="How Hugo Romat went from data visualization to digital ink to generative AI: the work, products, and papers behind each chapter." />
+<meta name="author" content="Hugo Romat" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://hugoromat.github.io/journey.html" />
+<meta name="theme-color" content="#ffffff" />
+<meta name="color-scheme" content="only light" />
+
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Journey | Hugo Romat" />
+<meta property="og:description" content="How Hugo Romat went from data visualization to digital ink to generative AI: the work, products, and papers behind each chapter." />
+<meta property="og:url" content="https://hugoromat.github.io/journey.html" />
+<meta property="og:image" content="https://hugoromat.github.io/assets/hugo.png" />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand brand-home" href="index.html">Hugo Romat</a>
+    <nav class="topnav" aria-label="Pages">
+      <a href="work.html">Work</a>
+      <a class="active" href="journey.html" aria-current="page">Journey</a>
+      <a href="publications.html">Publications</a>
+    </nav>
+  </div>
+</header>
+
+<main class="content">
+  <section class="band">
+    <div class="wrap">
+      <h1 class="section">How I got here</h1>
+      <p class="section-lede">Making content respond to people: first data, then ink, now generative AI.</p>
+
+      <!-- 01 · Generative AI -->
+      <article class="area" id="area-ai">
+        <header class="area-head">
+          <span class="area-num" aria-hidden="true">01</span>
+          <div class="area-head-text">
+            <p class="area-kicker">2023 &mdash; today</p>
+            <h3 class="area-title">Building generative AI that people create with</h3>
+            <p class="area-sub">From fine-tuning and evaluating models to the real-time systems and agents around them.</p>
+            <p class="area-tags"><span class="tag">Model fine-tuning</span><span class="tag">Model evaluation</span><span class="tag">Generative UI</span><span class="tag">Real-time diffusion</span><span class="tag">Multi-agent systems</span><span class="tag">User simulation</span><span class="tag">Spatial prompting</span></p>
+          </div>
+        </header>
+
+        <div class="area-card">
+          <h4 class="area-h">My work</h4>
+          <p class="impact-lead">I build generative UI: interfaces a model creates in the moment from a sentence, a sketch, or a tap. That takes models that understand intent from very little and respond fast enough to feel instant. I fine-tune those models, build the real-time systems that serve them, and evaluate them on whether they actually help people.</p>
+          <p>I also led image generation and image understanding work in Copilot and the image pipeline for Xbox Design Lab, and helped ship Microsoft Ink Canvas, an AI-powered, pen-first app for Windows.</p>
+        </div>
+
+        <div class="media-strip">
+          <figure><img src="assets/media/msrepic-vibegaming-summer2025-preview.gif" alt="Vibe gaming: a game world that follows the player's imagination" decoding="async" /><figcaption><a href="https://msrepic.github.io/#exploration-09" target="_blank" rel="noopener">Vibe gaming</a>, shown at the Research Showcase</figcaption></figure>
+          <figure><img src="assets/media/msrepic-texterial-spring2025-preview.gif" alt="Texterial: shaping text like a material with gestures" decoding="async" /><figcaption>Texterial: text as a material you shape</figcaption></figure>
+          <figure><img src="assets/media/msrepic-aiinstruments-chi2025-preview.gif" alt="AI-Instruments: a generative container filling with art-style variations" decoding="async" /><figcaption>AI-Instruments: prompts become tools</figcaption></figure>
+        </div>
+
+        <div class="area-cols">
+          <div class="area-card">
+            <h4 class="area-h">In products</h4>
+            <ul class="impact-list">
+              <li><strong>Copilot &middot; Drawing in the Copilot app</strong><p>Technical lead for image generation in the <a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Copilot app</a>. I drove the Stable Diffusion stack end to end and set direction for the front-end and back-end engineers building it.</p></li>
+              <li><strong><a class="ext" href="https://support.microsoft.com/en-us/windows/ai/ai-apps/use-copilot-pc-features-in-paint" target="_blank" rel="noopener">Microsoft Paint &middot; Cocreator</a></strong><p>Shaped the live AI sketching canvas that turns scribbles into art in Paint.</p></li>
+              <li><strong>Copilot &middot; Image understanding</strong><p>Fine-tuned a small vision-language model (Phi + LoRA) that analyzes images and suggests actions, and deployed it to internal testing. Also led the analysis of how people use image input.</p></li>
+              <li><strong>Copilot &middot; Computer-using agent</strong><p>Built a computer-using agent that runs in a custom Linux container and took it from a leadership demo to a product.</p></li>
+              <li><strong><a class="ext" href="https://support.microsoft.com/en-us/microsoft-365-copilot/how-microsoft-365-copilot-notebooks-works" target="_blank" rel="noopener">Copilot Notebooks</a></strong><p>Worked with the Loop design team on a hackathon prototype that combined existing content and AI summaries into new pages. This work helped shape Copilot Notebooks.</p></li>
+              <li><strong><a class="ext" href="https://xboxdesignlab.xbox.com/" target="_blank" rel="noopener">Xbox &middot; Design Lab</a></strong><p>Led the ControlNet and Stable Diffusion pipeline that lets people design custom Xbox controllers.</p></li>
+            </ul>
+          </div>
+          <div class="area-card">
+            <h4 class="area-h">Key papers</h4>
+            <ul class="key-papers">
+              <li><a href="publications.html#pub-marquardtrrpprd25">ImaginationVellum</a><span class="kp-venue">UIST 2025 <span class="kp-award">&#9733; Honorable Mention</span></span><p>An ideation canvas where spatial layout, generative strokes, and history become the prompt.</p></li>
+              <li><a href="publications.html#pub-richeogbrpmih25">AI-Instruments</a><span class="kp-venue">CHI 2025 <span class="kp-award">&#9733; Honorable Mention</span></span><p>Prompts become reusable tools you apply directly to content.</p></li>
+              <li><a href="publications.html#pub-shenmrhrc26">Texterial</a><span class="kp-venue">CHI 2026 <span class="kp-award">&#9733; Honorable Mention</span></span><p>Shape text with gestures, using a language model to interpret your edits.</p></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="area-card">
+          <h4 class="area-h">Talks &amp; demos</h4>
+          <ul class="talks">
+            <li><span class="t-year">2026</span><span><strong>MLADS</strong> &middot; Our generative UI work featured</span></li>
+            <li><span class="t-year">2026</span><span><strong>UX for Generative AI conference</strong> &middot; Making AI interactive</span></li>
+            <li><span class="t-year">2025</span><span><strong>Microsoft Research Showcase</strong> &middot; Vibe Gaming, plus an 8-person hackathon on generative games presented to Xbox leadership</span></li>
+            <li><span class="t-year">2025</span><span><strong>Microsoft Research Fair</strong> &middot; ImaginationVellum, with private demos to Office AI and Gaming AI leaders</span></li>
+            <li><span class="t-year">2024</span><span><strong>Research Demo Fair</strong> &middot; Intent Tagging and micro-prompting with Copilot</span></li>
+            <li><span class="t-year">2024</span><span><strong><a class="ext" href="https://www.microsoft.com/en-us/research/publication/microsoft-new-future-of-work-report-2024/" target="_blank" rel="noopener">New Future of Work report</a></strong> &middot; Featured AI-Instruments, Intent Tagging, and the intelligent canvas</span></li>
+          </ul>
+        </div>
+
+        <div class="future" hidden>
+          <h4 class="area-h">Building the future</h4>
+          <p class="future-lede">Five directions I&rsquo;m building toward.</p>
+          <div class="future-grid">
+            <div class="future-item"><h5>Pixel UI</h5><p>Interfaces become generated, adaptive, and infinitely malleable. Every pixel can respond.</p></div>
+            <div class="future-item"><h5>Kinetic Diffusion</h5><p>Media becomes something you shape, not just consume. Artifacts stay alive and explorable.</p></div>
+            <div class="future-item"><h5>Flowing Diffusion</h5><p>Creation keeps pace with human intent. Interfaces emerge and evolve alongside thought.</p></div>
+            <div class="future-item"><h5>Flux Diffusion</h5><p>Reality becomes an editable canvas. Generative AI transforms the physical world in real time.</p></div>
+            <div class="future-item"><h5>Coalescence</h5><p>Intelligence becomes a place, not a tool. Agents, people, and artifacts share a living workspace.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02 · Ink -->
+      <article class="area" id="area-ink">
+        <header class="area-head">
+          <span class="area-num" aria-hidden="true">02</span>
+          <div class="area-head-text">
+            <p class="area-kicker">2019 &mdash; 2026</p>
+            <h3 class="area-title">Ink &amp; new input</h3>
+            <p class="area-sub">Pen, touch, and devices that bring interaction closer to thought.</p>
+            <p class="area-tags"><span class="tag">Digital ink</span><span class="tag">Pen + touch</span><span class="tag">Handwriting AI</span><span class="tag">Cross-device</span><span class="tag">Accessibility</span></p>
+          </div>
+        </header>
+
+        <div class="area-card">
+          <h4 class="area-h">My work</h4>
+          <p class="impact-lead">I built and shipped the ink models behind <a href="https://techcommunity.microsoft.com/blog/microsoft365insiderblog/quickly-create-neat-lines-and-shapes-while-inking-in-onenote-on-windows/4218279" target="_blank" rel="noopener">Draw &amp; Hold</a>, <a href="https://support.microsoft.com/en-us/onenote/onenote-help-and-learning/ink-faster-with-gestures-for-creating-shapes-deleting-ink-and-more" target="_blank" rel="noopener">Scratchout</a>, and <a href="https://techcommunity.microsoft.com/blog/microsoft365insiderblog/enhance-your-inking-with-handwriting-straightening-in-onenote-on-windows/4225103" target="_blank" rel="noopener">handwriting straightening</a> in OneNote. On Microsoft&rsquo;s Pen &amp; Ink team, I turned prototypes into features across OneNote, Loop, and Copilot, and that work led to Microsoft Ink Canvas, shipped in 2026.</p>
+          <p>It started with a 2018 internship, where I built pen and touch techniques for content and data and demonstrated them to Satya Nadella, Panos Panay, and Rajesh Jha. At ETH Zurich, I then built new input devices for VR and mobile.</p>
+        </div>
+
+        <div class="media-strip">
+          <figure><img src="assets/media/romat-activeink-chi2019-preview.gif" alt="ActiveInk: annotating a data visualization with a pen" decoding="async" /><figcaption>ActiveInk: thinking with data, in ink</figcaption></figure>
+          <figure><img src="assets/media/romat-spaceink-uist2019-preview.gif" alt="SpaceInk: document content reflowing to make space for handwritten notes" decoding="async" /><figcaption>SpaceInk: documents make room for your notes</figcaption></figure>
+          <figure><img src="assets/media/romat-flashpen-tvcg2021-preview.gif" alt="Flashpen: a high-precision pen for virtual reality" decoding="async" /><figcaption>Flashpen: precise inking in VR</figcaption></figure>
+        </div>
+
+        <div class="area-cols">
+          <div class="area-card">
+            <h4 class="area-h">In products</h4>
+            <ul class="impact-list">
+              <li><strong><a class="ext" href="https://support.microsoft.com/en-us/surface/introducing-microsoft-ink-canvas" target="_blank" rel="noopener">Microsoft Ink Canvas &middot; Shipped 2026</a></strong><p>An AI-powered, pen-first app pre-installed on Surface Pro 12-inch (2nd Edition) and available on Windows through the <a href="https://apps.microsoft.com/detail/9n30nfk5lq1f" target="_blank" rel="noopener">Microsoft Store</a>. It is the result of five years of work on pen + AI, from research prototypes and generative ink to pen-driven image generation.</p></li>
+              <li><strong><a class="ext" href="https://techcommunity.microsoft.com/blog/microsoft365insiderblog/enhance-your-inking-with-handwriting-straightening-in-onenote-on-windows/4225103" target="_blank" rel="noopener">OneNote &middot; Ink straightening</a></strong><p>Designed and implemented the straightening algorithms that make handwriting more legible, shipped them in the OneNote codebase, and led the end-to-end evaluation through rollout.</p></li>
+              <li><strong>OneNote &middot; Sketch to image</strong><p>Turned our prototypes into sketch-to-image on the OneNote canvas with the Pen &amp; Ink incubation team.</p></li>
+              <li><strong>Loop &middot; Ink as a first-class citizen</strong><p>Won 1st place in the 2025 Office AI hackathon with ink on the lock screen, in Loop, and in Copilot chat. The product team then started building an ink canvas into <a href="https://www.microsoft.com/en-us/microsoft-loop" target="_blank" rel="noopener">Loop</a>.</p></li>
+              <li><strong>Office &middot; Sketch beautification</strong><p>Led a top-three 2024 hackathon project on beautifying sketches, which was then adopted as a new experience across Office apps.</p></li>
+              <li><strong>Generative ink &amp; handwriting legibility</strong><p>Tech lead on handwriting generation and on new ML approaches that segment ascenders, descenders, and baselines to make ink more legible and accessible.</p></li>
+            </ul>
+          </div>
+          <div class="area-card">
+            <h4 class="area-h">Key papers</h4>
+            <ul class="key-papers">
+              <li><a href="publications.html#pub-romatrhlapc19">ActiveInk</a><span class="kp-venue">CHI 2019 <span class="kp-award">&#9733; Honorable Mention</span></span><p>Ink annotations that act on the data they mark, for active reading of visualizations.</p></li>
+              <li><a href="publications.html#pub-romatprha19">SpaceInk</a><span class="kp-venue">UIST 2019</span><p>Document content reflows to make space for in-context handwritten annotations.</p></li>
+              <li><a href="publications.html#pub-romatfm021a">Flashpen</a><span class="kp-venue">IEEE VR 2021</span><p>A high-fidelity, high-precision multi-surface pen for virtual reality.</p></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03 · Data -->
+      <article class="area" id="area-data">
+        <header class="area-head">
+          <span class="area-num" aria-hidden="true">03</span>
+          <div class="area-head-text">
+            <p class="area-kicker">2016 &mdash; 2020</p>
+            <h3 class="area-title">Data that responds</h3>
+            <p class="area-sub">Interactive tools for exploring and presenting data.</p>
+            <p class="area-tags"><span class="tag">Information visualization</span><span class="tag">Graph drawing</span><span class="tag">Animation</span><span class="tag">Pictographs</span><span class="tag">Data comics</span></p>
+          </div>
+        </header>
+
+        <div class="area-card">
+          <h4 class="area-h">My work</h4>
+          <p class="impact-lead">I started out building interactive visualization tools: animated network graphs that encode data in motion, and an editor for drawing expressive diagrams directly. This was my Ph.D. work at Inria, in collaboration with Microsoft Research.</p>
+          <p>Later, I brought it to generative AI. I used charts to constrain image generation, which became the AI infographics pipeline in Microsoft Designer.</p>
+        </div>
+
+        <div class="media-strip">
+          <figure><img src="assets/media/romat-graphies-tvcg2021-preview.gif" alt="Graphies: expressive node-link diagrams authored directly" decoding="async" /><figcaption>Graphies: expressive node-link diagrams</figcaption></figure>
+          <figure><img src="assets/media/romat-animatededges-chi2018-preview.gif" alt="Animated particles encoding data along graph edges" decoding="async" /><figcaption>Animated particles that encode data</figcaption></figure>
+          <figure><img src="assets/media/msrepic-visdesigner-spring2024-preview.gif" alt="Data-driven image generation: charts turned into imagery" decoding="async" /><figcaption>Data-driven image generation</figcaption></figure>
+        </div>
+
+        <div class="area-cols">
+          <div class="area-card">
+            <h4 class="area-h">In products</h4>
+            <ul class="impact-list">
+              <li><strong><a class="ext" href="https://designer.microsoft.com/" target="_blank" rel="noopener">Microsoft Designer &middot; AI infographics</a></strong><p>Developed a method that uses a chart&rsquo;s depth map to guide image generation, then prototyped it with Stable Diffusion and ControlNet. The prototype led to a hackathon with the Designer team and became the SDXL pipeline for AI infographics.</p></li>
+              <li><strong>Microsoft Security &middot; Data comics</strong><p>Launched a joint internship with Microsoft Security that tells the story of security incidents through data comics.</p></li>
+            </ul>
+          </div>
+          <div class="area-card">
+            <h4 class="area-h">Key papers</h4>
+            <ul class="key-papers">
+              <li><a href="publications.html#pub-romatap21">Graphies</a><span class="kp-venue">IEEE TVCG 2021</span><p>Expressive authoring of node-link diagrams, beyond default circles and lines.</p></li>
+              <li><a href="publications.html#pub-romatabrp18">Animated Edge Textures</a><span class="kp-venue">CHI 2018</span><p>A design space for animating edges to encode data in network visualizations.</p></li>
+              <li><a href="publications.html#pub-zhengcrrbchm21">Sketchnote Strategies</a><span class="kp-venue">CHI 2021 <span class="kp-award">&#9733; Best Paper</span></span><p>Components, dimensions, and strategies for effective visual note taking.</p></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <span>&copy; <span id="yr">2026</span> Hugo Romat</span>
+    <span>Seattle, WA &middot; <a href="mailto:hugo.romat@gmail.com">hugo.romat@gmail.com</a></span>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<script src="script.js"></script>
+</body>
+</html>

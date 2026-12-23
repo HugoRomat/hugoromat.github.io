@@ -1,7 +1,6 @@
 # Hugo Romat — Personal Website
 
-A single-page personal/academic portfolio for **Hugo Romat, Ph.D.**, Senior Research
-Engineer at Microsoft Research. Static HTML/CSS/JS — no build step required to deploy.
+An engineering portfolio for **Hugo Romat**, AI engineer and tech lead at Microsoft Research. Static HTML/CSS/JS — no build step required to deploy.
 
 The design is compact and quiet: a soft pastel gradient backdrop, Manrope type, small
 uppercase eyebrows, and white cards with inset media. All content, copy, and code here are Hugo's own.
@@ -9,9 +8,12 @@ uppercase eyebrows, and white cards with inset media. All content, copy, and cod
 ## Structure
 
 ```
-index.html              # The whole page (hero, Journey, Projects, Recognition, Experience, Publications, Education)
+index.html              # Homepage: intro plus a few featured items per section
+work.html               # Products and research prototypes, with links
+journey.html            # The three journey chapters in full
+publications.html       # Full publication list with PDFs and BibTeX
 styles.css              # All styling
-script.js               # Cite popovers, copy-to-clipboard, smooth scroll, active-nav highlight
+script.js               # Cite popovers, copy-to-clipboard, smooth scroll, old-link redirects
 robots.txt              # Search-engine crawling rules and sitemap location
 sitemap.xml             # Search-engine sitemap for the site
 assets/
@@ -50,19 +52,19 @@ until then the site shows tasteful placeholders.
 
 ## Update the profile links
 
-The hero links to Google Scholar, DBLP, ACM, and LinkedIn — all four point at the real
-profiles. To change any of them, edit `index.html` (search for `scholar.google`,
-`dblp.org`, `dl.acm.org`, and `linkedin.com`).
+The hero in `index.html` links to GitHub, LinkedIn, email, and Google Scholar. DBLP and ACM
+are linked from the intro of `publications.html`.
 
 ## Journey
 
-The `#journey` section has three chapters (`#area-ai`, `#area-ink`, `#area-data`). Each has
-Motivation, My work, a media strip, Key papers (linking to `#pub-<id>` entries, which
-scroll to and highlight the paper), and In products.
+`journey.html` has three chapters (`#area-ai`, `#area-ink`, `#area-data`). Each has
+My work, a media strip, In products, and Key papers (linking to `publications.html#pub-<id>`,
+which highlights the paper). Old `/#pub-<id>` and `/#area-<id>` links redirect to the
+right page. The homepage shows a short card for each chapter.
 
 ## Publications
 
-The publication list is hand-authored directly in `index.html` (the year-grouped
+The publication list is hand-authored directly in `publications.html` (the year-grouped
 `<ol class="pub-list">` blocks inside the `#research` section). To add, edit, or
 remove a paper, edit that HTML by hand. Each entry carries its own authors, venue label,
 optional award badge (`<span class="award">…</span>`), DOI/arXiv links, and BibTeX block.

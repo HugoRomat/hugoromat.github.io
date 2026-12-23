@@ -51,6 +51,7 @@ body {
 img { max-width: 100%; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 2px; }
+.ext::after { content: "\00a0\2197"; font-size: 0.8em; font-weight: 400; color: var(--ink-faint); }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 p { margin: 0; }
 strong { font-weight: 600; color: var(--ink); }
@@ -85,6 +86,7 @@ strong { font-weight: 600; color: var(--ink); }
 .hero-role { font-size: 15px; color: var(--ink-soft); margin-top: 4px; }
 .hero-logo { display: inline-block; vertical-align: -2px; }
 .hero-lede { max-width: 900px; font-size: 16.5px; line-height: 1.6; color: var(--ink-soft); padding-top: 20px; border-top: 1px solid var(--line-strong); }
+.hero-more { padding-top: 0; margin-top: 12px; border-top: 0; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; }
 .chip { display: inline-flex; align-items: center; gap: 5px; font-size: 14px; font-weight: 600; color: var(--ink); border-bottom: 1px solid var(--line-strong); padding-bottom: 1px; transition: color 0.2s ease, border-color 0.2s ease; }
 .chip svg { width: 16px; height: 16px; flex: none; color: var(--ink-soft); transition: color 0.2s ease; }
@@ -100,19 +102,30 @@ strong { font-weight: 600; color: var(--ink); }
 /* ——— Sections ——— */
 .band { padding: 56px 0 0; }
 .hero + .band { padding-top: 32px; }
-h2.section {
+h1.section, h2.section {
   font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.15;
   margin: 0 0 18px; padding-bottom: 14px; border-bottom: 1px solid var(--line-strong);
 }
 .section-lede, .pub-intro { max-width: 860px; font-size: 14.5px; color: var(--ink-soft); margin: 0 0 22px; }
 
 /* ——— Cards (shared) ——— */
-.area-card, .rec-card, .xp, .pub-list, .media-strip figure, .showreel, .future {
+.area-card, .work-card, .xp, .pub-list, .media-strip figure, .showreel, .future {
   background: var(--card);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
 .area-h { font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); margin: 0 0 10px; }
+
+/* ——— Selected work ——— */
+.work-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.work-card { display: flex; flex-direction: column; padding: 18px 20px; font-size: 13.5px; color: var(--ink-soft); }
+.work-card h3 { font-size: 17px; font-weight: 600; letter-spacing: -0.01em; color: var(--ink); margin: 2px 0 6px; }
+.work-type { font-size: 12px; font-weight: 600; color: var(--accent); }
+.work-stack { margin-top: auto; padding-top: 12px; font-size: 12px; font-weight: 600; color: var(--ink); }
+.work-card h3 a { color: inherit; }
+.work-card h3 a:hover { color: var(--accent); text-decoration: none; }
+.chapter-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--radius-in); background: var(--inset); margin-bottom: 12px; }
+.more-link { margin-top: 14px; font-size: 14px; font-weight: 600; }
 
 /* ——— Journey ——— */
 .area + .area { margin-top: 44px; }
@@ -125,7 +138,7 @@ h2.section {
 .area-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .tag { padding: 3px 10px; font-size: 12px; font-weight: 500; color: var(--ink-soft); }
 
-.area-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 12px; }
+.area-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 12px; margin-bottom: 12px; }
 .area-card { padding: 18px 20px; min-width: 0; }
 .area > .area-card { margin-bottom: 12px; }
 .area-card > p { font-size: 14px; color: var(--ink-soft); }
@@ -139,12 +152,16 @@ h2.section {
 .media-strip .fig-contain img { object-fit: contain; padding: 10px; }
 .media-strip figcaption { padding: 8px 8px 4px; font-size: 12.5px; font-weight: 600; line-height: 1.35; color: var(--ink); }
 
-.key-papers, .impact-list, .talks, .rec-card ul { list-style: none; margin: 0; padding: 0; }
+.key-papers, .impact-list, .talks { list-style: none; margin: 0; padding: 0; }
 .key-papers li, .impact-list li { padding: 8px 0; border-top: 1px solid var(--line); }
 .key-papers li:first-child, .impact-list li:first-child { border-top: 0; padding-top: 0; }
 .key-papers li:last-child, .impact-list li:last-child { padding-bottom: 0; }
 .key-papers a, .key-papers .kp-title { font-size: 14px; font-weight: 600; color: var(--ink); }
 .key-papers a:hover { color: var(--accent); text-decoration: none; }
+.link-list .link-url { font-size: 12.5px; font-weight: 400; color: var(--accent); overflow-wrap: anywhere; }
+.link-list .link-url:hover { text-decoration: underline; }
+h2.group { font-size: 18px; font-weight: 600; letter-spacing: -0.01em; margin: 28px 0 12px; }
+.group-note { font-size: 13.5px; color: var(--ink-soft); margin: -8px 0 12px; }
 .kp-venue { margin-left: 6px; font-size: 12px; color: var(--ink-faint); }
 .kp-award { color: var(--gold); font-weight: 600; margin-left: 4px; }
 .key-papers p, .impact-list p { font-size: 13px; line-height: 1.5; color: var(--ink-soft); margin-top: 1px; }
@@ -169,18 +186,10 @@ h2.section {
 .showreel-text .section-lede:last-child { margin-bottom: 0; }
 .showreel video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius-in); background: #000; }
 
-/* ——— Recognition ——— */
-.rec-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-.rec-card { padding: 18px 20px; }
-.rec-card h3 { font-size: 15px; font-weight: 600; margin: 0 0 8px; }
-.rec-card li { font-size: 13.5px; color: var(--ink-soft); padding: 6px 0; border-top: 1px solid var(--line); }
-.rec-card li:first-child { border-top: 0; padding-top: 0; }
-.rec-card li a { color: var(--ink); font-weight: 600; }
-
-/* ——— Experience & education ——— */
+/* ——— Education ——— */
 .xp-list { display: grid; gap: 10px; }
 .xp { display: grid; grid-template-columns: 44px 1fr; gap: 16px; align-items: start; padding: 14px 18px; }
-.xp-logo { width: 44px; height: 44px; border-radius: var(--radius-in); background: var(--inset); display: grid; place-items: center; padding: 8px; }
+.xp-logo { width: 44px; height: 44px; border-radius: var(--radius-in); background: var(--inset); display: grid; place-items: center; padding: 5px; }
 .xp-logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .xp-body { min-width: 0; }
 .xp-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
@@ -189,6 +198,7 @@ h2.section {
 .xp-org .place { color: var(--ink-faint); }
 .xp-date { font-size: 12.5px; color: var(--ink-faint); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .xp-note { font-size: 13.5px; color: var(--ink-soft); margin-top: 4px; }
+
 
 /* ——— Publications ——— */
 .pub-intro a { font-weight: 600; }
@@ -240,7 +250,7 @@ h2.section {
 /* ——— Responsive ——— */
 @media (max-width: 860px) {
   .future-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .area-cols, .rec-grid, .showreel-row { grid-template-columns: 1fr; }
+  .area-cols, .work-grid, .showreel-row { grid-template-columns: 1fr; }
   .showreel-row { gap: 4px; }
 }
 @media (max-width: 600px) {
@@ -254,7 +264,8 @@ h2.section {
   .area-num { font-size: 44px; }
   .area-head { gap: 14px; }
   .band { padding-top: 44px; }
-  h2.section { font-size: 26px; }
+  h1.section, h2.section { font-size: 26px; }
+  .brand-home { display: block; }
   .media-strip { grid-template-columns: 1fr 1fr; }
   .media-strip figure:nth-child(3) { display: none; }
   .future-grid { grid-template-columns: 1fr; }
